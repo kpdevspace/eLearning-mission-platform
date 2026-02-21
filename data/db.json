@@ -1,0 +1,19 @@
+{
+  "users": [
+    { "id": "u-teacher", "username": "teacher", "password": "1234", "role": "teacher", "name": "Teacher" },
+    { "id": "u-student-01", "username": "student01", "password": "1234", "role": "student", "name": "Student 01" }
+  ],
+  "missions": [
+    { "id": "mission-01", "title": "Hello App + UI พื้นฐาน" },
+    { "id": "mission-02", "title": "State & Interaction" },
+    { "id": "mission-03", "title": "List + CRUD เบื้องต้น" },
+    { "id": "mission-04", "title": "Navigation & App Structure" },
+    { "id": "mission-05", "title": "Data Persistence (SwiftData)" },
+    { "id": "mission-06", "title": "Dashboard + Charts" },
+    { "id": "mission-07", "title": "Networking + API" },
+    { "id": "mission-08", "title": "Authentication Concept" },
+    { "id": "mission-09", "title": "Notifications & Deadline Alerts" },
+    { "id": "mission-10", "title": "Polish + Demo Day" }
+  ],
+  "progress": []
+}

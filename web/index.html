@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full Mission Platform</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Full Mission Platform</h1>
+
+      <section id="loginCard" class="card">
+        <h2>เข้าสู่ระบบ</h2>
+        <input id="username" placeholder="username" />
+        <input id="password" placeholder="password" type="password" />
+        <button id="loginBtn">Login</button>
+        <p id="loginMsg" class="muted"></p>
+      </section>
+
+      <section id="appCard" class="card hidden">
+        <div class="topbar">
+          <div>
+            <h2 id="welcome"></h2>
+            <p class="muted">ติ๊กภารกิจที่เสร็จแล้ว ระบบจะบันทึกให้ทันที</p>
+          </div>
+          <button id="logoutBtn">Logout</button>
+        </div>
+
+        <ul id="missionList" class="mission-list"></ul>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
