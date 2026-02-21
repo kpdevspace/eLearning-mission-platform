@@ -6,6 +6,8 @@
 - Login ครู/นักเรียน (mock users)
 - แสดง Mission 1-10
 - ติ๊กสถานะ completed ต่อ mission ต่อผู้ใช้
+- ส่งงานราย mission (นักเรียน)
+- Dashboard สรุปภาพรวมทั้งห้อง (ครู)
 - บันทึกข้อมูลลงไฟล์ `data/db.json`
 - API พร้อมต่อยอดเป็นระบบจริง
 
@@ -25,11 +27,14 @@ node server.js
 ## โครง API (MVP)
 - `POST /api/auth/login`
 - `GET /api/missions`
+- `GET /api/users?role=student`
 - `GET /api/progress?userId=...`
 - `POST /api/progress`
+- `GET /api/submissions?userId=...&missionId=...`
+- `POST /api/submissions`
+- `GET /api/dashboard/summary`
 
-## Next (Phase 2)
-- Assignment submission
-- Dashboard ครู (ภาพรวมทั้งห้อง)
+## Next (Phase 3)
 - rubric scoring
 - export report
+- assignment attachment/file upload

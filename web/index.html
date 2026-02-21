@@ -29,6 +29,30 @@
 
         <ul id="missionList" class="mission-list"></ul>
       </section>
+
+      <section id="studentSubmitCard" class="card hidden">
+        <h3>ส่งงาน (สำหรับนักเรียน)</h3>
+        <select id="submissionMission"></select>
+        <textarea id="submissionNote" rows="4" placeholder="ลิงก์งาน / รายละเอียดงานที่ส่ง"></textarea>
+        <button id="submitBtn">ส่งงาน</button>
+        <p id="submitMsg" class="muted"></p>
+      </section>
+
+      <section id="teacherDashboardCard" class="card hidden">
+        <h3>Dashboard ครู</h3>
+        <button id="refreshDashboardBtn">รีเฟรชข้อมูล</button>
+        <table>
+          <thead>
+            <tr>
+              <th>นักเรียน</th>
+              <th>Mission สำเร็จ</th>
+              <th>ความคืบหน้า</th>
+              <th>จำนวนงานที่ส่ง</th>
+            </tr>
+          </thead>
+          <tbody id="dashboardBody"></tbody>
+        </table>
+      </section>
     </div>
 
     <script src="app.js"></script>

@@ -2,7 +2,7 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; m
 .container { max-width: 880px; margin: 24px auto; padding: 16px; }
 .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; border: 1px solid #e2e8f0; }
 h1 { margin: 0 0 12px; }
-input { display:block; width:100%; margin:8px 0; padding:10px; border:1px solid #cbd5e1; border-radius:8px; }
+input, select, textarea { display:block; width:100%; margin:8px 0; padding:10px; border:1px solid #cbd5e1; border-radius:8px; font: inherit; }
 button { padding:10px 14px; border:none; background:#0ea5e9; color:#fff; border-radius:8px; cursor:pointer; }
 button:hover { opacity:.92; }
 .hidden { display:none; }
@@ -11,3 +11,6 @@ button:hover { opacity:.92; }
 .mission-list { list-style:none; padding:0; margin:0; }
 .mission-item { display:flex; align-items:center; gap:10px; padding:10px; border:1px solid #e2e8f0; border-radius:10px; margin:8px 0; }
 .mission-item input { width:auto; margin:0; }
+table { width:100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border:1px solid #e2e8f0; padding:8px; text-align:left; }
+th { background:#f8fafc; }
